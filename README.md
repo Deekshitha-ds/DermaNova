@@ -1,77 +1,75 @@
-# DermaNova AI – Backend
+# DermaNova AI – Frontend
 
 ### AI-Powered Facial Skin Analysis and Personalized Skincare Recommendation Platform
 
-DermaNova AI is an intelligent skincare platform that combines computer vision, machine learning, and backend technologies to analyze facial skin concerns and provide personalized skincare recommendations.
+DermaNova AI is an intelligent skincare platform that combines modern web technologies with AI-powered analysis to help users understand their skin concerns and explore personalized skincare recommendations.
 
-This repository contains the Python backend responsible for application logic, API development, database operations, facial skin analysis, and recommendation-related services.
+This repository contains the React.js frontend responsible for the user interface, navigation, user interactions, dashboard, skin analysis experience, and presentation of personalized skincare results.
 
 ## Key Features
 
-- **Facial Skin Analysis:** Processes facial images to identify visible skin concerns.
-- **AI-Based Detection:** Integrates YOLO object detection to identify skin conditions such as blackheads, dark spots, nodules, papules, pustules, and whiteheads.
-- **Image Processing:** Uses OpenCV, MediaPipe, and NumPy for image processing and facial analysis.
-- **REST API Development:** Provides API endpoints for communication between the frontend and backend.
-- **Database Management:** Uses MySQL and SQLAlchemy ORM to manage user profiles, scan results, and scan history.
-- **Personalized Recommendations:** Supports skincare recommendation functionality based on analysis results.
+- **User Authentication:** Provides login and registration interfaces for users.
+- **Interactive Dashboard:** Displays user information, scan summaries, and skincare insights.
+- **Skin Analysis Interface:** Allows users to upload facial images and access AI-powered skin analysis.
+- **Analysis Results:** Presents detected skin concerns and analysis results through an interactive interface.
+- **Product Recommendations:** Displays personalized skincare product recommendations.
+- **Hair Care:** Provides personalized hair care routines based on user preferences and concerns.
+- **Scan History:** Allows users to view and manage their previous skin analysis results.
+- **AI Assistant:** Provides an interactive assistant interface for skincare-related guidance.
+- **Responsive UI:** Offers a user-friendly interface across different screen sizes.
 
 ## Technology Stack
 
 | Category | Technologies |
 |---|---|
-| Programming Language | Python |
-| Backend Framework | FastAPI |
-| Database | MySQL |
-| ORM | SQLAlchemy |
-| Object Detection | YOLO (Ultralytics) |
-| Image Processing | OpenCV, NumPy |
-| Facial Processing | MediaPipe |
-| API Documentation | Swagger / OpenAPI |
+| Programming Language | JavaScript |
+| Frontend Framework | React.js |
+| Build Tool | Vite |
+| Styling | CSS, Tailwind CSS |
+| API Integration | Axios |
+| Routing | React Router |
+| UI Components | React Icons |
+| Backend Communication | REST APIs |
 
 ## System Architecture
 
-The backend acts as the central processing layer between the React frontend, database, and AI/ML components.
+The frontend acts as the presentation layer, communicating with the FastAPI backend through REST APIs to retrieve user data, submit images for analysis, and display results.
 
 ```text
-       React Frontend
-             |
-             v
-        REST APIs
-             |
-             v
-       FastAPI Backend
-             |
-       +-----+------+
-       |            |
-       v            v
-   MySQL DB     AI/ML Models
-       |            |
-       |        YOLO / OpenCV
-       |        MediaPipe
-       |            |
-       +-----+------+
-             |
-             v
-      Analysis Results
-             |
-             v
-   Personalized Recommendations
+       User
+        |
+        v
+   React Frontend
+        |
+        v
+   User Interface
+        |
+        v
+    API Integration
+        |
+        v
+   FastAPI Backend
+        |
+        v
+   Analysis Results
+        |
+        v
+ Personalized UI
 ```
 
 ## Project Structure
 
-The backend is organized into application modules for handling API operations, database interactions, and machine learning functionality.
+The frontend is organized into reusable components, application pages, API integration modules, and styling resources for managing the user interface and application functionality.
 
-The exact directory structure may vary according to the current implementation.
+## Related Repository
 
-## related file
-**Frontend:** [DermaNova AI – React.js](https://github.com/Deekshitha-ds/DermaNova)
+**Backend:** [DermaNova AI – Python / FastAPI](https://github.com/Deekshitha-ds/dermanovab)
 
 ## Project Objective
 
-The objective of DermaNova AI is to combine modern backend engineering and AI-based image analysis to build a practical skincare intelligence platform.
+The objective of DermaNova AI is to provide an interactive and user-friendly platform that connects AI-powered skin analysis with personalized skincare experiences.
 
-The project demonstrates hands-on experience with Python programming, backend development, REST API integration, relational database management, ORM, and computer vision.
+The project demonstrates practical experience with frontend development, React.js, API integration, component-based architecture, responsive UI design, and full-stack application development.
 
 ## Developer
 
